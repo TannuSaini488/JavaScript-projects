@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.btn-container {
+    width: 50vh;
+}
+.line-one, .line-two{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3vh;
+    margin-top: 5vh;
+}
+.btn{
+    height: 20vh;
+    width: 20vh;
+    border-radius: 10%;
+    border: 5px solid black;
+}
+.red{
+    background-color: #d95980;
+}
+.yellow{
+    background-color: #f99b45;
+}
+.green{
+    background-color: #63aac0;
+}
+.purple{
+    background-color: #819ff9;
+}
+
+.flash{
+    background-color: #fff;
+}
+
+.greenFlash{
+    background-color: green;
+}

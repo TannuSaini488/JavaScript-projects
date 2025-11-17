@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    height: 100vh;
+    background: linear-gradient(160deg, #232220, #4e4c4f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.outerBox{
+    height: 30vh;
+    width: 100vh;
+    background: linear-gradient(180deg,#161d23,#4e4d49);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    font-size: 25vh;
+    color: #f7c6c2;
+}
